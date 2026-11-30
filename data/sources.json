@@ -122,7 +122,7 @@
     "type": "gov-calendar",
     "stream": "both",
     "url": "https://majorevent.gov.taipei/",
-    "lastScannedAt": "2026-11-24T10:30:00+08:00",
+    "lastScannedAt": "2026-12-01T10:00:00+08:00",
     "lastStatus": "ok"
   },
   {
@@ -131,8 +131,8 @@
     "type": "gov-calendar",
     "stream": "both",
     "url": "https://www.travel.taipei/zh-tw/event/calendar",
-    "lastScannedAt": "2026-11-24T10:30:00+08:00",
-    "lastStatus": "partial"
+    "lastScannedAt": "2026-12-01T10:00:00+08:00",
+    "lastStatus": "failed"
   },
   {
     "id": "ntpc-culture",
@@ -230,7 +230,7 @@
     "type": "venue",
     "stream": "outdoor",
     "url": "https://www.musiccenter.taipei/",
-    "lastScannedAt": "2026-10-06T02:08:41+08:00",
+    "lastScannedAt": "2026-12-01T10:00:00+08:00",
     "lastStatus": "ok"
   },
   {
@@ -257,7 +257,7 @@
     "type": "gov-calendar",
     "stream": "both",
     "url": "https://www.klcg.gov.tw/tw/klcg1/3168.html",
-    "lastScannedAt": "2026-11-24T10:30:00+08:00",
+    "lastScannedAt": "2026-12-01T10:00:00+08:00",
     "lastStatus": "ok"
   },
   {
@@ -401,7 +401,7 @@
     "type": "venue",
     "stream": "outdoor",
     "url": "https://tam.gov.taipei/",
-    "lastScannedAt": "2026-11-24T10:30:00+08:00",
+    "lastScannedAt": "2026-12-01T10:00:00+08:00",
     "lastStatus": "ok"
   },
   {
@@ -518,7 +518,7 @@
     "type": "venue",
     "stream": "outdoor",
     "url": "https://christmasland.ntpc.gov.tw/",
-    "lastScannedAt": "2026-11-24T10:30:00+08:00",
+    "lastScannedAt": "2026-12-01T10:00:00+08:00",
     "lastStatus": "ok"
   },
   {
@@ -537,6 +537,15 @@
     "stream": "both",
     "url": "https://www.swingtaiwan.com/xmas-events/",
     "lastScannedAt": "2026-11-24T10:30:00+08:00",
+    "lastStatus": "ok"
+  },
+  {
+    "id": "taipei-newyear-official",
+    "name": "臺北最High新年城（臺北旅遊網）",
+    "type": "gov-calendar",
+    "stream": "outdoor",
+    "url": "https://2027newyear.travel.taipei",
+    "lastScannedAt": "2026-12-01T10:00:00+08:00",
     "lastStatus": "ok"
   }
 ]
