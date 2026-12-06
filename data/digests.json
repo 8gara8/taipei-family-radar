@@ -272,5 +272,16 @@
       "ahk-german-xmas-market-ntpc-2026-12-04",
       "ntpc-christmasland-star-concert-2026-12-12"
     ]
+  },
+  {
+    "weekOf": "2026-W50",
+    "intro": "這週末（12/12–13）板橋耶誕城有戶外演唱會、圓山德國聖誕市集最後一個週末，還有VIPT四語文化美食音樂祭。下週六（12/19）北流耶誕小鎮與基隆潮聲音樂會登場！",
+    "highlightEventIds": [
+      "ahk-german-xmas-market-taipei-2026-12-11",
+      "ntpc-christmasland-star-concert-2026-12-12",
+      "rti-vipt-culture-food-music-festival-2026-12-13",
+      "tmc-xmas-musicland-2026-12-19",
+      "keelung-harbor-year-end-concert-2026-12-19"
+    ]
   }
 ]
