@@ -131,8 +131,8 @@
     "type": "gov-calendar",
     "stream": "both",
     "url": "https://www.travel.taipei/zh-tw/event/calendar",
-    "lastScannedAt": "2026-12-01T10:00:00+08:00",
-    "lastStatus": "failed"
+    "lastScannedAt": "2026-12-08T08:30:00+08:00",
+    "lastStatus": "ok"
   },
   {
     "id": "ntpc-culture",
@@ -149,7 +149,7 @@
     "type": "aggregator",
     "stream": "both",
     "url": "https://www.accupass.com/",
-    "lastScannedAt": "2026-11-03T02:08:26+08:00",
+    "lastScannedAt": "2026-12-08T08:30:00+08:00",
     "lastStatus": "ok"
   },
   {
@@ -212,7 +212,7 @@
     "type": "gov-calendar",
     "stream": "cultural",
     "url": "https://klpas.klcg.gov.tw/",
-    "lastScannedAt": "2026-12-07T02:19:00+08:00",
+    "lastScannedAt": "2026-12-08T08:30:00+08:00",
     "lastStatus": "ok"
   },
   {
