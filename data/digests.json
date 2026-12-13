@@ -283,5 +283,16 @@
       "tmc-xmas-musicland-2026-12-19",
       "keelung-harbor-year-end-concert-2026-12-19"
     ]
+  },
+  {
+    "weekOf": "2026-W51",
+    "intro": "這週末（12/19–20）北流耶誕小鎮有親子舞台、基隆潮聲市集好逛，週六晚上天文館免費觀星、週日北市圖有英語故事時間。下週三（12/24）台北101耶誕戶外光雕秀登場，耶誕氣氛濃厚！",
+    "highlightEventIds": [
+      "tmc-xmas-musicland-2026-12-19",
+      "keelung-harbor-year-end-market-2026-12-19",
+      "tam-free-stargazing-2026-12-19",
+      "tpml-small-world-english-story-2026-12-20",
+      "taipei101-xmas-light-show-2026-12-24"
+    ]
   }
 ]
