@@ -286,13 +286,13 @@
   },
   {
     "weekOf": "2026-W51",
-    "intro": "這週末（12/19–20）北流耶誕小鎮有親子舞台、基隆潮聲市集好逛，週六晚上天文館免費觀星、週日北市圖有英語故事時間。下週三（12/24）台北101耶誕戶外光雕秀登場，耶誕氣氛濃厚！",
+    "intro": "這週末（12/19–20）北流耶誕小鎮有親子舞台、基隆潮聲市集、新北管樂嘉年華，週六晚天文館免費觀星。下週五（12/25）天文館有免費聖誕場次、公館免費入園。",
     "highlightEventIds": [
       "tmc-xmas-musicland-2026-12-19",
+      "ntpc-christmasland-windband-2026-12-19",
       "keelung-harbor-year-end-market-2026-12-19",
       "tam-free-stargazing-2026-12-19",
-      "tpml-small-world-english-story-2026-12-20",
-      "taipei101-xmas-light-show-2026-12-24"
+      "tam-xmas-morning-galaxy-2026-12-25"
     ]
   }
 ]

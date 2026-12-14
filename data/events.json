@@ -925,6 +925,35 @@
     "weekFound": "2026-W50"
   },
   {
+    "id": "tam-xmas-morning-galaxy-2026-12-25",
+    "title": "天文館免費「邂逅銀河系－聖誕晨光」宇宙劇場場次",
+    "stream": "outdoor",
+    "category": "other",
+    "organizer": "臺北市立天文科學教育館",
+    "venue": "天文館宇宙劇場",
+    "address": "臺北市士林區基河路363號",
+    "area": "臺北市士林區",
+    "startDate": "2026-12-25",
+    "startTime": "10:00",
+    "isFree": true,
+    "priceNote": "免費（網路報名150名＋現場排隊100名）",
+    "ageFit": "ok",
+    "ageFitReason": "圓頂劇場看星空很新奇，但內容是否適合幼兒未確認，2歲可能坐不住，建議走現場排隊並隨時準備離場。",
+    "summary": "12/25 上午10:00 在天文館宇宙劇場的免費聖誕節場次。網路報名 12/8 起至 12/23 22:00，額滿提前截止；另有100個現場排隊名額，依序入場。行憲紀念日連假的親子選項，帶孩子看圓頂星空。",
+    "sourceName": "臺北市立天文科學教育館",
+    "sourceUrl": "https://tam.gov.taipei/",
+    "tags": [
+      "科學",
+      "天文",
+      "聖誕",
+      "士林",
+      "免費"
+    ],
+    "status": "upcoming",
+    "discoveredAt": "2026-12-15T10:00:00+08:00",
+    "weekFound": "2026-W51"
+  },
+  {
     "id": "tpw-gongguan-xmas-free-entry-2026-12-25",
     "title": "2026公館聖誕季耶誕節免費入園日",
     "titleOriginal": "2026公館聖誕季「誕願與你．奇遇水博」",
